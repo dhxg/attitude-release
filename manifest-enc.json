@@ -1,25 +1,25 @@
 {
   "product": "态度插件",
-  "version": "0.18.69",
-  "min_ver": "0.18.39",
+  "version": "0.18.93",
+  "min_ver": "0.18.69",
   "force": false,
-  "notes": "新增「版面/页码」：九宫格锚点一键排页码，支持起止页、排除页、奇偶页偏移、独立图层；字体卡颜色直连 CDR 原生取色面板；修复工具栏收窄与抠图相关问题。",
+  "notes": "批量导出改版：文件名一行搞定（名称+尺寸/时间/序号/自定义模板，单位毫米/厘米/米）；可一键导出到当天文件夹，撞名自动 _01；面板加宽到 560、字号与行距放大；去掉「导出后打开目录」和完成卡关闭按钮；应用ICC 固定开启。",
   "encrypted": "ATENC1",
-  "fileCount": 12,
-  "totalSize": 3411744.0,
-  "sig": "LW7Jabl89nhWBQpeOiweAklWSRvrKcaGw3YMwlU9CdC5+/ctOyqwHYHCNQ+2xgoEubJeuAWYq99e2ZV68Kcv3mC0QW0d4WU8fR89pSZBOdSlZqSwkNtxFQ3P4CUS0Z0IcI5TEq2hzxybmGOvJTWuEUGEkBwH8/eIpbl6UXt0J+VX8vXP8xWWGMCcz9bICjsLjcR7i98hmPh3PRYMaZgYxNcIa5TSH8EUoOEPmjWgAB8BaXYXMceBUUXfc9VJ8XLh3w/FneprnykKvItU1fMgy3D9rUk24wShxiV4Kr8XBtPezy6pfb0RVSfxgio3WIxa6QrFOqkyiBPJUtvfFbIznA==",
+  "fileCount": 11,
+  "totalSize": 3700244.0,
+  "sig": "KNYO6uzIQFlGE11qrnd58/XV9Cd7Kj0yz8b+lEx12DkMZ1EJkaBPVxdJnePCPrSKHXLNc0uSo9wl8kLdL77qLEhMlH4HP1gf3zZgc1LBxGJMR7LuHtX4ShH9RHsq56kTCTa0qjHx0v+KHBWuQSMmqmBeSrB53fJx++xBRpbNnjAhnm1KieGNZ8tc1J0GwPbRUt9Bwj3Ja3qac/VimusgbOqe1FOEOcWvu+xnCckIXCxpdSU293ZO0b7YYfSfSXkCGHMFnx2p3a4cb8bCHY0FMAkG6BJtuA2j9e88O8mrMJ6FqUbrIrvK0MgWpk190we6UJ+V8zg2YM6o4dNEn09rBw==",
   "files": [
     {
       "path": "AppUI.xslt",
-      "sha256": "af0a26d6d66c8de4eef440fb7620059319ab008366b3fcbc589fbf2330947460",
-      "size": 5246,
+      "sha256": "3c550019e243020e23986674db28cd62ac75e696ea35333fd58d81211b7d2915",
+      "size": 5429,
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/dhxg/attitude-release/main/enc/AppUI.xslt.atenc",
       "enc": true
     },
     {
       "path": "AttitudeAddOn.dll",
-      "sha256": "0ada4d173ef260e2fb129d1183af94a25278d8f43d6266e385d8fd4840293474",
-      "size": 2543104,
+      "sha256": "627295c58408696a6bc08468f9cd1e38f349ca70289acb362af7712e53089ae5",
+      "size": 2831872,
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/dhxg/attitude-release/main/enc/AttitudeAddOn.dll.atenc",
       "enc": true
     },
@@ -46,8 +46,8 @@
     },
     {
       "path": "features.txt",
-      "sha256": "c1da3e11c43941529f2738b8e1044b59480613a630cb1a3a0fbbabd70628fa56",
-      "size": 1193,
+      "sha256": "577355cf80cd529a922395966b174cd0ae4466f12ae5b3c9a97995367091c302",
+      "size": 1275,
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/dhxg/attitude-release/main/enc/features.txt.atenc",
       "enc": true
     },
@@ -66,13 +66,6 @@
       "enc": true
     },
     {
-      "path": "plugin-integrity.txt",
-      "sha256": "5aeabeb46787b3106fc97ecf0e784ee4905d818c7b691ce68d4c46e521afd858",
-      "size": 535,
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/dhxg/attitude-release/main/enc/plugin-integrity.txt.atenc",
-      "enc": true
-    },
-    {
       "path": "ppocr_keys.txt",
       "sha256": "a1c84d9bdb9ab29043c58896224d32941783eb821629618416dcb08f12886492",
       "size": 26250,
@@ -81,8 +74,8 @@
     },
     {
       "path": "version.txt",
-      "sha256": "00f5e0fbb43e6dbd9d215c8f5f0077c0bac208e04e4dbceadcfc9139ef165a40",
-      "size": 8,
+      "sha256": "6fea1b858e9271c7e8f06f12516da3b571a951e6641a27fa923c56e8f1c0f65b",
+      "size": 10,
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/dhxg/attitude-release/main/enc/version.txt.atenc",
       "enc": true
     },
