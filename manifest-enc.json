@@ -1,13 +1,13 @@
 {
   "product": "态度插件",
-  "version": "0.20.1",
-  "min_ver": "0.19.3",
+  "version": "0.20.2",
+  "min_ver": "0.20.1",
   "force": false,
-  "notes": "0.20.1 文案修正：面板更新提示改为点右下角更新",
+  "notes": "自动贴图不留档：实景照片用完即删、设计稿关面板清空、超大图解码上限并弹框提示；批量比例检查改读文件头、清晰度预检带上限",
   "encrypted": "ATENC1",
   "fileCount": 12,
-  "totalSize": 4136571.0,
-  "sig": "XUHRo7QwvnzljfkdQD6+1/nb9p0R/bcSFJZmD1pR5qJy2dNEO0NpXTy0xY1+zO1vrCw61uewzdhPT217rkgS+0uiUTi3IjWztaCJBEo6T8qY4kjp5Ww5/bmvi9oQo+KES+krpO2m5kXr0zOY/CPNno6io/13WTjSZ9NpOLO8fpwT2I40UZ2uQRuL6sik9Bm+WZNE8NR3rR/LW5yMjTjN0nS3J+Bc+46+hQiOp2uskAXwR/2EYUFTkXJ1hgwm/Otocijzk4hflLeUIJKMldfhoZGWoqmiF9updZFi4GCfhtFuwzhL/vwVat43eK3p6ybh3eHB2si8OTek7W5ynphlAw==",
+  "totalSize": 4175484.0,
+  "sig": "C9zvgn0Pvtw3p88rqo5Emp6LHHqe1iatUM5AWpbnn5Sg4arWkgmIybQZMzlk9AKXZf7bs4aOMzcf+GFuISifjb82YUGMMPiz9xNqA4nGoVWq2dzEksbWE+y71heoRGFelOyv95Ei11yFi2cI/brWDSQuDWSnDWRYwfbdKnE+9qkkE751kqTaaIBKI8r7c5NhHsya1ktIhRys/bX5fkwpFX8mt6q/2Fpcl4Y52zgoeL6tsuS5sed2bmCCSbec9AYo9wihxzJ1BrX+tjd9ebrUDa52wi9ufiVC1nIe82ChyBXbI/bxgPGTaRiBw+eWrqJ6wREwg8N+U06Af9Fmb/ZKSw==",
   "files": [
     {
       "path": "AppUI.xslt",
@@ -18,8 +18,8 @@
     },
     {
       "path": "AttitudeAddOn.dll",
-      "sha256": "277c34677220d672079353c5b3770213fdc1bfbad86543d26aa15950dbbd6382",
-      "size": 3267584,
+      "sha256": "eab9c50abf605d57e52993d631e47400964c066ea09efbb0654a27edcc354808",
+      "size": 3306496,
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/dhxg/attitude-release/main/enc/AttitudeAddOn.dll.atenc",
       "enc": true
     },
@@ -67,7 +67,7 @@
     },
     {
       "path": "plugin-integrity.txt",
-      "sha256": "c01b5b30e4e06fe2ca266d674161d6141c8cd19236d9fa87f78086b0d810a914",
+      "sha256": "4cb692478ba6c9a566bd8b187142ea2ee980f5133e7a78179e5d481478b79e4b",
       "size": 533,
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/dhxg/attitude-release/main/enc/plugin-integrity.txt.atenc",
       "enc": true
@@ -81,8 +81,8 @@
     },
     {
       "path": "version.txt",
-      "sha256": "743d13342ab3ea396e769643a60d1838adb35d640ce2f4938d7c149c127f5ea8",
-      "size": 8,
+      "sha256": "11854e378a559bc4e0ffaf5994d91a1b224b31e37214ae56b94db2f0aabb0c6e",
+      "size": 9,
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/dhxg/attitude-release/main/enc/version.txt.atenc",
       "enc": true
     },
