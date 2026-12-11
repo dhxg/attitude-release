@@ -1,13 +1,13 @@
 {
   "product": "态度插件",
-  "version": "0.20.2",
-  "min_ver": "0.20.1",
+  "version": "0.21.0",
+  "min_ver": "0.20.2",
   "force": false,
-  "notes": "自动贴图不留档：实景照片用完即删、设计稿关面板清空、超大图解码上限并弹框提示；批量比例检查改读文件头、清晰度预检带上限",
+  "notes": "",
   "encrypted": "ATENC1",
   "fileCount": 12,
-  "totalSize": 4175484.0,
-  "sig": "C9zvgn0Pvtw3p88rqo5Emp6LHHqe1iatUM5AWpbnn5Sg4arWkgmIybQZMzlk9AKXZf7bs4aOMzcf+GFuISifjb82YUGMMPiz9xNqA4nGoVWq2dzEksbWE+y71heoRGFelOyv95Ei11yFi2cI/brWDSQuDWSnDWRYwfbdKnE+9qkkE751kqTaaIBKI8r7c5NhHsya1ktIhRys/bX5fkwpFX8mt6q/2Fpcl4Y52zgoeL6tsuS5sed2bmCCSbec9AYo9wihxzJ1BrX+tjd9ebrUDa52wi9ufiVC1nIe82ChyBXbI/bxgPGTaRiBw+eWrqJ6wREwg8N+U06Af9Fmb/ZKSw==",
+  "totalSize": 4819156.0,
+  "sig": "RuYohuI1aR0sqxlDQA+bfIB3iLsFrqIqHJk6+yUpC3D3hzJtrhphJRP5ItqxiJuO3BYh5cSmW8Df0mMtae/zDXQnsdS3zfFP0yJ9f7eFptFAdgeGzyCSM5luxQ4WsnErDxrCzuPhpYDlKtV8YyWmBUGZpF4e62S+9ha4UzMRlMAgkuBU786z++n0oFg7VXamsz0yWO69jajrjaMApAaVx4qR4tUR0xQq9LILM53uVWf9shQU4UB5MkprQEEMnyOplA4nY60NgjgzH5MbazuHMgEkCpWrvZ2eUmbBdTU6GPtSLaHHOmZ3atlt6A7G+Ys35xshte5kyXSK6zO8Yr1zRQ==",
   "files": [
     {
       "path": "AppUI.xslt",
@@ -18,8 +18,8 @@
     },
     {
       "path": "AttitudeAddOn.dll",
-      "sha256": "eab9c50abf605d57e52993d631e47400964c066ea09efbb0654a27edcc354808",
-      "size": 3306496,
+      "sha256": "c5157cf3abf3429d441d83bc7d541369413788ff18747b5d00080e7c57624039",
+      "size": 3950080,
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/dhxg/attitude-release/main/enc/AttitudeAddOn.dll.atenc",
       "enc": true
     },
@@ -46,8 +46,8 @@
     },
     {
       "path": "features.txt",
-      "sha256": "3217efedd9ce2caf5e7d16f608682dc85133452318c422a06bd9c6de8593f123",
-      "size": 1359,
+      "sha256": "fb832078c425c5b0a4ccb2723da4fde697738efa25c7bab94f38edc942d2aed3",
+      "size": 1448,
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/dhxg/attitude-release/main/enc/features.txt.atenc",
       "enc": true
     },
@@ -67,7 +67,7 @@
     },
     {
       "path": "plugin-integrity.txt",
-      "sha256": "4cb692478ba6c9a566bd8b187142ea2ee980f5133e7a78179e5d481478b79e4b",
+      "sha256": "42135ea24bb3e4b00d4d9aecbbf26711db70a47785d7c500ba49ed0f6d46f69a",
       "size": 533,
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/dhxg/attitude-release/main/enc/plugin-integrity.txt.atenc",
       "enc": true
@@ -81,8 +81,8 @@
     },
     {
       "path": "version.txt",
-      "sha256": "11854e378a559bc4e0ffaf5994d91a1b224b31e37214ae56b94db2f0aabb0c6e",
-      "size": 9,
+      "sha256": "e059fdcd726d7b488a0f9eb8d7f5f88dfbc9222438ff57c2e68ac9d0ddcd467e",
+      "size": 8,
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/dhxg/attitude-release/main/enc/version.txt.atenc",
       "enc": true
     },
